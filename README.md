@@ -1,16 +1,16 @@
 ![dda2fy2-23e76c18-d970-4c90-a9e0-56310d1e455f](https://github.com/user-attachments/assets/dbaea5a2-1cd0-463d-b620-b0049ff5adce)
 
-hi !! i'm *roguehearted*, also known as *rogue* (or my actual name-- *cipher!*)
+hi !! i'm *soulmutt*, also known as *soul* (or my actual name-- *cipher!* you may also call me *uzi* if we are close,,..,/pos)
 
 https://roguehearted.carrd.co/ **☆** https://colormytree.me/2025/01KC1PZEPVVT5PS0S3AFA8YEJ6
 
-**¸.☆.¸**⁭ 18+ server, safe #1 occassionally. 
+**¸.☆.¸**⁭ 18+ server, safe #1 occassionally,
 
 ^ *usually in the general picnic/market/bakery areas,, if you cant find me here, i'm on a pi or explorin !!*
 
 **✦✧✦✧**
 
-19, april 4th **✩** he/she/it **✩** queer+polyamorous+interbinary
+19, april 4th **✩** he/she/it **✩** queer+ambiamorous+interbinary
 
 **< myriadfall 3**
 
@@ -28,10 +28,10 @@ W2I, *there is a fair chance i will not see your public message,, whispering is 
 
 i'm a very, very social person, though that doesn't mean i'm neccessarily good at it,, please be patient with me !!
 
-*i am a multishipper & am occassionally okay with/looking for roleplay !! just whisper and ask me.*
+*i am a multishipper & am occassionally okay with/looking for roleplay !! just whisper and ask me*
 
 **✦✧✦✧**
 
-**☆** ***dni***; minors in general (*if i'm on 18+ server!*), under 16 (*if i'm on safe server!*) t.r.a.s.h, proship, alfred's playhouse, jjba
+**☆** ***dni***; minors in general (*if i'm on 18+ server!*), under 16 (*if i'm on safe server!*) t.r.a.s.h, proship, alfred's playhouse, jjba. uzi kins please iwec i do Nawt do well w twinkins
 
 ![dda2fy2-23e76c18-d970-4c90-a9e0-56310d1e455f](https://github.com/user-attachments/assets/d2844e25-f61a-4ec5-9481-d33fcf6207ec)
